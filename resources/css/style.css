@@ -1,0 +1,23 @@
+
+:root {
+    --primary-color: #2563eb;
+    --hover-animation: all 0.3s ease;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+}
+.hover-scale {
+    transition: var(--hover-animation);
+}
+.hover-scale:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+.hover-grow {
+    transition: var(--hover-animation);
+}
+.hover-grow:hover {
+    padding-left: 1rem !important;
+    background: rgba(255,255,255,0.1);
+}
